@@ -1,6 +1,6 @@
 # Surfshark Promo Code (December 2026)
 
-**Updated 18 December 2026: the current Surfshark referral code is YfMSFwqn, and it works through the link below.**
+**Updated 24 December 2026: the current Surfshark referral code is YfMSFwqn, and it works through the link below.**
 
 New Surfshark customers get **3 extra months** on a 1-year or 2-year plan, or 1 extra month on a monthly plan. This comes on top of the sale price.
 
@@ -14,7 +14,7 @@ New Surfshark customers get **3 extra months** on a 1-year or 2-year plan, or 1 
 | Who can use it | People who have never had a Surfshark account |
 | Time limit | Buy within 30 days of first opening the link |
 | Refunds | A refund in the first 30 days cancels the extra months |
-| Last checked | 18 December 2026 |
+| Last checked | 24 December 2026 |
 
 ## How to use it
 
